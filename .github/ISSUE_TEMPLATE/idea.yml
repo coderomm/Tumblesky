@@ -1,0 +1,22 @@
+name: Share an idea
+description: Something you'd like Tumblesky to do.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We read every idea. We can't promise to build them all.
+
+        **This page is public.** Please don't post your license key, email address or order number.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+      description: Tell us what you'd see on your screen, or what you'd do with it.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: When would you use it?
+      description: A small example is enough.

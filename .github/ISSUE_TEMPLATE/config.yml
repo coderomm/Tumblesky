@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: License, payment or refund
+    url: https://tumblesky.app/?utm_source=github#contact
+    about: Please write to us instead. Issues here are public, so never post a license key, email address or order number.
+  - name: Help
+    url: https://github.com/coderomm/tumblesky/blob/main/SUPPORT.md
+    about: Quick fixes, known limits, moving your license and removing the app.

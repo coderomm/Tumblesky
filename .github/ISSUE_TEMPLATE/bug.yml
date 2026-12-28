@@ -1,0 +1,71 @@
+name: Report a bug
+description: Something in Tumblesky looks wrong or doesn't work.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for telling us. **This page is public.** Please don't post your license key, email address or order number, and check that screenshots don't show anything private.
+
+        For license, payment or refund questions, [write to us](https://tumblesky.app/?utm_source=github#contact) instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you see, and what did you expect? A picture or short clip helps a lot.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen too?
+      placeholder: |
+        1. Choose Snow
+        2. Move the Dock to the left
+        3. …
+  - type: dropdown
+    id: weather
+    attributes:
+      label: Which weather was on?
+      options:
+        - Snow
+        - Blizzard
+        - Rain
+        - Sakura (cherry blossom)
+        - Leaves (autumn leaves)
+        - Fireworks
+        - Fireflies
+        - Starfall (shooting stars)
+        - Aurora (northern lights)
+        - All of them, or not about the weather
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Tumblesky version
+      description: In Settings, under General.
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Your Mac and macOS version
+      description: In the Apple menu, under About This Mac. Leave out the serial number.
+      placeholder: MacBook Air M2, macOS 15.6
+    validations:
+      required: true
+  - type: input
+    id: screens
+    attributes:
+      label: Screens
+      description: How many, and is the Dock at the bottom, left or right?
+      placeholder: Two screens, Dock at the bottom
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Before you send
+      options:
+        - label: There is no license key, email address or order number in this report.
+          required: true
