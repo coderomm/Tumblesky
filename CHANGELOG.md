@@ -4,11 +4,10 @@ What changes in each version of Tumblesky.
 
 ## 1.0.0
 
-Not released yet. Planned for 7 January 2027.
-
-The first version:
+1 January 2027. The first version:
 
 - Nine kinds of weather: snow, blizzard, cherry blossom, rain, fireflies, autumn leaves, shooting stars, northern lights and fireworks
+- Fireflies that gather round your pointer, fireworks where you click, and leaves you can scatter
 - Snow that piles up on your windows and the Dock, and flies off when you shake a window
 - Snowballs, snowmen, a slingshot and a snowplough
 - A fox, Christmas trees, fairy lights and visits from Santa

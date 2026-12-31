@@ -14,23 +14,19 @@
 </p>
 
 <p align="center">
-  <img src="images/shake-snow-off-a-window.gif" width="800" alt="Snow piled up on top of a Mac window flies off when the window is shaken">
+  <img src="images/nine-weathers.jpg" width="800" alt="Nine Mac desktops, one for each weather: snow, blizzard, cherry blossom, rain, fireflies, autumn leaves, shooting stars, northern lights and fireworks">
 </p>
 
-Tumblesky is a Mac menu bar app that makes it snow on your desktop while you work. The snow piles up on your open windows and on the Dock. Shake a window and it all flies off.
+Tumblesky is a Mac menu bar app that brings a whole year of weather to your desktop while you work: blossom for spring, rain and fireflies for summer, leaves for autumn, snow for winter, and shooting stars, northern lights and fireworks for any night you like.
 
-When you've had enough winter, there are eight more kinds of weather, from rain and cherry blossom to fireflies and northern lights.
+You can play with it too. Hold your pointer still and fireflies gather round it. Click to set off fireworks. Scatter the leaves on the Dock, or shake the snow off a window.
 
 > [!NOTE]
 > **Tumblesky is a paid, closed-source app.** The code isn't here. This repo is where you'll find help, known limits and the changelog, and where you can report a bug or suggest an idea.
 >
-> **It opens in January 2027.** You can't buy or download it yet. [Join the waitlist](https://tumblesky.app/?utm_source=github#waitlist) and we'll write the day it does.
+> **[Get Tumblesky](https://tumblesky.app/?utm_source=github#pricing)** for macOS 14 or later. You buy it first, then download it and unlock it with the key in your email.
 
 ## Nine kinds of weather
-
-<p align="center">
-  <img src="images/nine-weathers.jpg" width="800" alt="Nine Mac desktops, one for each weather: snow, blizzard, cherry blossom, rain, fireflies, autumn leaves, shooting stars, northern lights and fireworks">
-</p>
 
 | Weather | What it does |
 |---|---|
@@ -52,13 +48,17 @@ In the app's menu, cherry blossom is called Sakura, autumn leaves are Leaves, sh
   <img src="images/play-with-the-snow.jpg" width="800" alt="Three snowmen standing on the Dock, a snowball rolling along the top of a window, and a slingshot on a window">
 </p>
 
+<p align="center">
+  <img src="images/shake-snow-off-a-window.gif" width="800" alt="Snow piled up on top of a Mac window flies off when the window is shaken">
+</p>
+
 - **Shake it off.** Give a window a good shake and its snow flies away. Make the window smaller and the snow slips off the sides.
 - **Roll a snowball.** Hold on the snow and roll. Flick to throw it.
 - **Build a snowman.** Pile up three snowballs, largest first, and your snowman wakes up.
 - **Take aim.** Pull back the slingshot and let go.
 - **Clear the Dock.** Send the snowplough along it.
 - **Decorate.** Add Christmas trees, or string fairy lights along your windows.
-- **Meet the fox.** It wanders by, naps, and likes to be stroked.
+- **Meet the fox.** Build a snowman and it may wander by. It naps, and likes to be stroked.
 - **Look up.** Santa passes overhead from 1 December to 6 January with one gift a day. You can keep him all year if you like.
 
 <p align="center">
@@ -69,7 +69,7 @@ In the app's menu, cherry blossom is called Sakura, autumn leaves are Leaves, sh
 
 - **Works on:** macOS 14 Sonoma or later, Apple silicon and Intel
 - **Lives in:** The menu bar. Look for a small leaf near the clock
-- **Price:** Paid once, no subscription: $15 for 1 Mac, $24 for 3 Macs, $36 for 5 Macs. Many countries have a lower price, and tax may be added
+- **Price:** Paid once, no subscription: $15 for 1 Mac, $24 for 3 Macs, $36 for 5 Macs. Early buyers pay a third less with the code `EARLYSKY` while the first 100 places last. Many countries have a lower price, and tax may be added
 - **Free trial:** There isn't one, so please look at [the clips on the site](https://tumblesky.app/?utm_source=github) first
 - **Updates:** Free within the major version you bought
 - **Permissions:** No special ones. No screen recording, no accessibility access
@@ -79,10 +79,11 @@ In the app's menu, cherry blossom is called Sakura, autumn leaves are Leaves, sh
 
 ## Install
 
-1. Get Tumblesky from [tumblesky.app](https://tumblesky.app/install?utm_source=github). The download opens there in January 2027.
-2. Drag it to your Applications folder and open it.
-3. Click the leaf in the menu bar and choose **Unlock Tumblesky…**
-4. Paste the license key from your purchase email. You need to be online for this step.
+1. [Buy Tumblesky](https://tumblesky.app/?utm_source=github#pricing), then press **Download Tumblesky** on the thank-you page. The link is in your email too, next to your key.
+2. Double-click the file, which ends in .dmg, and drag **Tumblesky** onto **Applications**.
+3. Open it from Applications. A short welcome shows you around.
+4. Paste the license key from your email and press **Unlock**. You need to be online for this step.
+5. Look for the small leaf near the clock, and click it to pick your weather.
 
 The [install page](https://tumblesky.app/install?utm_source=github) has pictures for each step. Stuck, or want to remove it? See [Help](SUPPORT.md).
 
