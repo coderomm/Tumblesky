@@ -69,7 +69,7 @@ In the app's menu, cherry blossom is called Sakura, autumn leaves are Leaves, sh
 
 - **Works on:** macOS 14 Sonoma or later, Apple silicon and Intel
 - **Lives in:** The menu bar. Look for a small leaf near the clock
-- **Price:** Paid once, no subscription: $15 for 1 Mac, $24 for 3 Macs, $36 for 5 Macs. Early buyers pay a third less with the code `EARLYSKY` while the first 100 places last. Many countries have a lower price, and tax may be added
+- **Price:** Paid once, no subscription: $6 for 1 Mac, $9 for 3 Macs, $15 for 5 Macs. The first 10 buyers pay a third less with the code `EARLYSKY`. Many countries have a lower price, and tax may be added
 - **Free trial:** There isn't one, so please look at [the clips on the site](https://tumblesky.app/?utm_source=github) first
 - **Updates:** Free within the major version you bought
 - **Permissions:** No special ones. No screen recording, no accessibility access
