@@ -114,7 +114,7 @@ No, it's only for Macs.
 Yes. [Here's how](SUPPORT.md#move-your-license-to-another-mac).
 
 **Can I get a refund?**<br>
-Sales are final once your key has been delivered. If you were charged twice, your key never arrived, or we made a clear mistake, we put it right. The [refund policy](https://tumblesky.app/terms?utm_source=github#refunds) has the details.
+Yes. Write to us within 14 days of buying and you get all your money back. You don't have to give a reason. The [refund policy](https://tumblesky.app/terms?utm_source=github#refunds) has the details.
 
 There are more answers on [the website](https://tumblesky.app/?utm_source=github#faq).
 
